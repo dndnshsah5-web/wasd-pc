@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бюджетный ПК - PCMASTER</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Специфические стили для таблицы характеристик */
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: #1e293b;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .specs-table td {
+            padding: 15px 20px;
+            border-bottom: 1px solid #334155;
+        }
+
+        .specs-table td:first-child {
+            font-weight: bold;
+            color: #3b82f6;
+            width: 30%;
+        }
+
+        .performance-list {
+            list-style: none;
+            padding: 20px;
+            background: rgba(59, 130, 246, 0.1);
+            border-left: 4px solid #3b82f6;
+            border-radius: 4px;
+        }
+
+        .performance-list li {
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">PC<span>MASTER</span></div>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="components.html">Комплектующие</a></li>
+                    <li><a href="builds.html">Сборки</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Бюджетный Игровой ПК</h1>
+            <p>Лучшее соотношение цены и производительности для входа в гейминг</p>
+        </div>
+    </section>
+
+    <main class="container" style="padding: 60px 20px;">
+        <div class="build-grid">
+            <div class="feature-card">
+                <h3>Конфигурация "Старт"</h3>
+                <table class="specs-table">
+                    <tr><td>Процессор</td><td>Intel Core i3-12100F / Ryzen 5 5500</td></tr>
+                    <tr><td>Видеокарта</td><td>NVIDIA GTX 1650 4GB / RX 6500 XT</td></tr>
+                    <tr><td>ОЗУ</td><td>16GB DDR4 3200MHz</td></tr>
+                    <tr><td>Накопитель</td><td>512GB NVMe SSD</td></tr>
+                    <tr><td>Блок питания</td><td>500W 80+ Bronze</td></tr>
+                </table>
+                <a href="contacts.html" class="btn">Заказать сборку</a>
+            </div>
+
+            <div class="feature-card">
+                <h3>FPS в играх (1080p / Low-Med)</h3>
+                <ul class="performance-list">
+                    <li><span>CS2</span> <strong>180+ FPS</strong></li>
+                    <li><span>Dota 2</span> <strong>140+ FPS</strong></li>
+                    <li><span>GTA V</span> <strong>90+ FPS</strong></li>
+                    <li><span>Cyberpunk 2077</span> <strong>45+ FPS</strong></li>
+                </ul>
+                <p style="margin-top: 20px; font-size: 0.9rem; color: #cbd5e1;">
+                    * Данные основаны на средних показателях тестов.
+                </p>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px;">
+            <h3>Почему этот ПК?</h3>
+            <p>Эта сборка идеально подходит для тех, кому нужен компьютер для учебы и популярных онлайн-проектов. Мы используем только надежные блоки питания и быстрые SSD, чтобы система работала плавно и без сбоев годами.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 PCMASTER. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рабочая станция - PCMASTER</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: #1e293b;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .specs-table td {
+            padding: 15px 20px;
+            border-bottom: 1px solid #334155;
+        }
+
+        .specs-table td:first-child {
+            font-weight: bold;
+            color: #3b82f6;
+            width: 35%;
+        }
+
+        .work-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .tag {
+            background: #334155;
+            color: #3b82f6;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-size: 0.85rem;
+            border: 1px solid #3b82f6;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(15, 23, 42, 0.1));
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px dashed #3b82f6;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">PC<span>MASTER</span></div>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="components.html">Комплектующие</a></li>
+                    <li><a href="builds.html">Сборки</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1591405351990-4726e331f141?auto=format&fit=crop&w=1350&q=80');">
+        <div class="container">
+            <h1>Рабочая станция "Titan"</h1>
+            <p>Бескомпромиссная мощность для профессиональных задач и творчества</p>
+        </div>
+    </section>
+
+    <main class="container" style="padding: 60px 20px;">
+        <div class="features">
+            <div class="feature-card">
+                <h3>Конфигурация "Creator Pro"</h3>
+                <table class="specs-table">
+                    <tr><td>Процессор</td><td>Core i9-14900K / Ryzen 9 7950X</td></tr>
+                    <tr><td>Видеокарта</td><td>RTX 4090 24GB / RTX A6000</td></tr>
+                    <tr><td>ОЗУ</td><td>64GB DDR5 6400MHz (up to 128GB)</td></tr>
+                    <tr><td>Накопитель</td><td>2TB NVMe Gen5 + 4TB HDD</td></tr>
+                    <tr><td>Питание</td><td>1200W 80+ Platinum</td></tr>
+                </table>
+                <a href="contacts.html" class="btn" style="display: block; text-align: center;">Запросить КП</a>
+            </div>
+
+            <div class="feature-card">
+                <h3>Для каких задач?</h3>
+                <p>Эта машина создана для того, чтобы вы не ждали окончания рендера часами.</p>
+                
+                <div class="work-tags">
+                    <div class="tag">3D Редндеринг</div>
+                    <div class="tag">Монтаж 8K Video</div>
+                    <div class="tag">Нейросети / AI</div>
+                    <div class="tag">Motion Design</div>
+                    <div class="tag">Виртуализация</div>
+                    <div class="tag">Архитектура</div>
+                </div>
+
+                <div class="highlight-box">
+                    <strong>Особенности:</strong>
+                    <p style="font-size: 0.9rem; color: #cbd5e1; margin-top: 10px;">
+                        • Использование ECC памяти (по запросу)<br>
+                        • Настройка системы под конкретный софт (Adobe, Autodesk, Blender)<br>
+                        • Расширенная гарантия и техподдержка
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 PCMASTER. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

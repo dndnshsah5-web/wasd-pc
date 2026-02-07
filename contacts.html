@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - PCMASTER</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Дополнительные стили специально для страницы контактов */
+        .contact-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            padding: 60px 0;
+        }
+
+        .contact-form {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 12px;
+            border-top: 4px solid #3b82f6;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #cbd5e1;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            background: #0f172a;
+            border: 1px solid #334155;
+            color: white;
+            border-radius: 6px;
+            outline: none;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: #3b82f6;
+        }
+
+        .contact-info h3 {
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        .info-item {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .info-icon {
+            font-size: 24px;
+            margin-right: 15px;
+            color: #3b82f6;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">PC<span>MASTER</span></div>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="components.html">Комплектующие</a></li>
+                    <li><a href="builds.html">Сборки</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Свяжитесь с нами</h1>
+            <p>Есть вопросы по сборке или заказу? Мы всегда на связи!</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="contact-content">
+            
+            <div class="contact-form">
+                <h3>Напишите нам</h3>
+                <form action="#">
+                    <div class="form-group">
+                        <label>Имя</label>
+                        <input type="text" placeholder="Ваше имя">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="example@mail.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Сообщение</label>
+                        <textarea rows="5" placeholder="Ваш вопрос..."></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%; border: none; cursor: pointer;">Отправить</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <h3>Наши контакты</h3>
+                <div class="info-item">
+                    <span class="info-icon">📍</span>
+                    <p>ул. Технологическая, 101, г. Москва</p>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">📞</span>
+                    <p>+7 (999) 123-45-67</p>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">📧</span>
+                    <p>info@pcmaster.ru</p>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">⏰</span>
+                    <p>Пн-Сб: 10:00 — 20:00</p>
+                </div>
+                <div class="feature-card" style="margin-top: 30px; text-align: center;">
+                    <h4>Бесплатная консультация</h4>
+                    <p>Подберем комплектующие под ваш бюджет за 15 минут.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 PCMASTER. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

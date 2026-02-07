@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игровой ПК - PCMASTER</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: #1e293b;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .specs-table td {
+            padding: 15px 20px;
+            border-bottom: 1px solid #334155;
+        }
+
+        .specs-table td:first-child {
+            font-weight: bold;
+            color: #3b82f6;
+            width: 35%;
+        }
+
+        .perf-badge {
+            background: #3b82f6;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            float: right;
+        }
+
+        .build-features {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .feature-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 3px solid #3b82f6;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">PC<span>MASTER</span></div>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="components.html">Комплектующие</a></li>
+                    <li><a href="builds.html">Сборки</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1350&q=80');">
+        <div class="container">
+            <h1>Игровой ПК "Pro Gamer"</h1>
+            <p>Ультимативный гейминг в 2K и 4K разрешении на ультра-настройках</p>
+        </div>
+    </section>
+
+    <main class="container" style="padding: 60px 20px;">
+        <div class="features">
+            <div class="feature-card">
+                <h3>Конфигурация "Advanced"</h3>
+                <table class="specs-table">
+                    <tr><td>Процессор</td><td>Intel Core i5-13600K / Ryzen 7 7700X</td></tr>
+                    <tr><td>Видеокарта</td><td>NVIDIA RTX 4070 12GB GDDR6X</td></tr>
+                    <tr><td>ОЗУ</td><td>32GB DDR5 6000MHz CL30</td></tr>
+                    <tr><td>Накопитель</td><td>1TB Samsung 980 Pro Gen4</td></tr>
+                    <tr><td>Охлаждение</td><td>СЖО 360мм (Водянка)</td></tr>
+                </table>
+                <a href="contacts.html" class="btn" style="display: block; text-align: center;">Хочу этот ПК</a>
+            </div>
+
+            <div class="feature-card">
+                <h3>Производительность (1440p Ultra)</h3>
+                <div style="margin-bottom: 15px;">
+                    <span>Cyberpunk 2077 (DLSS 3)</span> <span class="perf-badge">95+ FPS</span>
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <span>Call of Duty: Warzone</span> <span class="perf-badge">140+ FPS</span>
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <span>Forza Horizon 5</span> <span class="perf-badge">160+ FPS</span>
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <span>Spider-Man Remastered</span> <span class="perf-badge">110+ FPS</span>
+                </div>
+
+                <div class="build-features">
+                    <div class="feature-item">Ray Tracing</div>
+                    <div class="feature-item">DLSS 3 / FSR 3</div>
+                    <div class="feature-item">VR Ready</div>
+                    <div class="feature-item">RGB Подсветка</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 PCMASTER. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
